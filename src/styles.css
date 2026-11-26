@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Noto+Sans+Tamil:wght@400;560;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Tamil", "Noto Sans", sans-serif;
+  --font-display: "Fraunces", "Noto Sans Tamil", serif;
+  --color-bg: #14120e;
+  --color-surface: #221f1a;
+  --color-fg: #f6f1e7;
+  --color-muted: #b3a898;
+  --color-accent: #e0a04a;
+  --color-accent-fg: #1a140c;
+  --color-line: #3a342c;
+  --color-danger: #e07a62;
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    min-height: 100dvh;
+    line-height: 1.5;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
